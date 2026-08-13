@@ -1,3 +1,5 @@
+
+
 ## Getting Started
 
 First, run the development server:
@@ -8,3 +10,12 @@ pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Building for Production
+
+To build the app and run it in production mode:
+
+```bash
+pnpm build
+pnpm start
+```
